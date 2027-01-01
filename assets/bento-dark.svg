@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" fill="none" role="img" aria-labelledby="bento-title-d bento-desc-d">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="284" viewBox="0 0 840 284" fill="none" role="img" aria-labelledby="bento-title-d bento-desc-d">
   <title id="bento-title-d">Antares 开发经历与技术栈</title>
-  <desc id="bento-desc-d">三段开发实习经历，依次为后端开发、AI Agent 开发与 C 端产品工程（2026.12 — 至今）。技术栈分为三列：语言与框架（Java、Spring Boot、MyBatis-Plus、Python、FastAPI、SQLAlchemy、Alembic）、AI Agent（MCP、RAG、Function Calling、Milvus、Workflow、Agent 评测、Langfuse、LLM-as-a-Judge）、数据与消息（MySQL、PostgreSQL、Redis、RabbitMQ）。</desc>
+  <desc id="bento-desc-d">三段开发实习经历，依次为后端开发、AI Agent 开发与 C 端产品工程（2026.12 — 至今）。技术栈分为三列：语言与框架（Java、Python）、AI Agent（MCP、RAG、Workflow、Agent 评测）、数据与消息（MySQL、PostgreSQL、Redis、RabbitMQ）。</desc>
   <style>
     @keyframes nodeCore {
       0%, 100% { transform: scale(0.95); opacity: 0.9; }
@@ -43,7 +43,7 @@
   </defs>
 
   <!-- Single unified editorial canvas matching Hero -->
-  <rect x="0.5" y="0.5" width="839" height="295" rx="12" fill="#0B0D10" stroke="#22262D"/>
+  <rect x="0.5" y="0.5" width="839" height="283" rx="12" fill="#0B0D10" stroke="#22262D"/>
 
   <!-- Section 1: Experience Track (unified 36px margins) -->
   <text class="sans" x="36" y="34" font-size="12" font-weight="500" letter-spacing="0.06em" fill="#8B949E">开发经历</text>
@@ -82,8 +82,8 @@
   <line x1="36" y1="142" x2="804" y2="142" stroke="#22262D" stroke-width="1"/>
 
   <!-- Inset vertical hairlines matching Hero's editorial rule -->
-  <line x1="292" y1="162" x2="292" y2="274" stroke="#1E232B" stroke-width="1"/>
-  <line x1="548" y1="162" x2="548" y2="274" stroke="#1E232B" stroke-width="1"/>
+  <line x1="292" y1="162" x2="292" y2="262" stroke="#1E232B" stroke-width="1"/>
+  <line x1="548" y1="162" x2="548" y2="262" stroke="#1E232B" stroke-width="1"/>
 
   <!-- Column 01: Languages & Frameworks -->
   <g>
@@ -91,11 +91,8 @@
     <text class="sans" x="58" y="174" font-size="12" font-weight="500" letter-spacing="0.04em" fill="#8B949E">语言与框架</text>
     <line x1="36" y1="184" x2="266" y2="184" stroke="#1E232B" stroke-width="1"/>
 
-    <text class="sans" x="36" y="209" font-size="15" font-weight="600" fill="#F2F4F7">Java</text>
-    <text class="mono" x="36" y="227" font-size="11.5" fill="#8B949E">Spring Boot · MyBatis-Plus</text>
-
-    <text class="sans" x="36" y="254" font-size="15" font-weight="600" fill="#F2F4F7">Python</text>
-    <text class="mono" x="36" y="272" font-size="11.5" fill="#8B949E">FastAPI · SQLAlchemy · Alembic</text>
+    <text class="sans" x="36" y="216" font-size="15" font-weight="600" fill="#F2F4F7">Java</text>
+    <text class="sans" x="36" y="252" font-size="15" font-weight="600" fill="#F2F4F7">Python</text>
   </g>
 
   <!-- Column 02: AI Agent -->
@@ -104,11 +101,8 @@
     <text class="sans" x="340" y="174" font-size="12" font-weight="500" letter-spacing="0.04em" fill="#8B949E">AI Agent</text>
     <line x1="318" y1="184" x2="522" y2="184" stroke="#1E232B" stroke-width="1"/>
 
-    <text class="sans" x="318" y="209" font-size="15" font-weight="600" fill="#F2F4F7">MCP · RAG</text>
-    <text class="mono" x="318" y="227" font-size="11.5" fill="#8B949E">Function Calling · Milvus</text>
-
-    <text class="sans" x="318" y="254" font-size="15" font-weight="600" fill="#F2F4F7">Workflow · Agent 评测</text>
-    <text class="mono" x="318" y="272" font-size="11.5" fill="#8B949E">Langfuse · LLM-as-a-Judge</text>
+    <text class="sans" x="318" y="216" font-size="15" font-weight="600" fill="#F2F4F7">MCP · RAG</text>
+    <text class="sans" x="318" y="252" font-size="15" font-weight="600" fill="#F2F4F7">Workflow · Agent 评测</text>
   </g>
 
   <!-- Column 03: Data & Messaging -->
@@ -117,10 +111,10 @@
     <text class="sans" x="596" y="174" font-size="12" font-weight="500" letter-spacing="0.04em" fill="#8B949E">数据与消息</text>
     <line x1="574" y1="184" x2="804" y2="184" stroke="#1E232B" stroke-width="1"/>
 
-    <text class="sans" x="574" y="218" font-size="15" font-weight="600" fill="#F2F4F7">MySQL</text>
-    <text class="sans" x="688" y="218" font-size="15" font-weight="600" fill="#F2F4F7">PostgreSQL</text>
+    <text class="sans" x="574" y="216" font-size="15" font-weight="600" fill="#F2F4F7">MySQL</text>
+    <text class="sans" x="688" y="216" font-size="15" font-weight="600" fill="#F2F4F7">PostgreSQL</text>
 
-    <text class="sans" x="574" y="263" font-size="15" font-weight="600" fill="#F2F4F7">Redis</text>
-    <text class="sans" x="688" y="263" font-size="15" font-weight="600" fill="#F2F4F7">RabbitMQ</text>
+    <text class="sans" x="574" y="252" font-size="15" font-weight="600" fill="#F2F4F7">Redis</text>
+    <text class="sans" x="688" y="252" font-size="15" font-weight="600" fill="#F2F4F7">RabbitMQ</text>
   </g>
 </svg>
