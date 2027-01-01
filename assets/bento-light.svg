@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" fill="none" role="img" aria-labelledby="bento-title-l bento-desc-l">
+  <title id="bento-title-l">Antares 开发经历与技术栈</title>
+  <desc id="bento-desc-l">三段开发实习经历，依次为后端开发、AI Agent 开发与 C 端产品工程（2026.12 — 至今）。技术栈分为三列：语言与框架（Java、Spring Boot、MyBatis-Plus、Python、FastAPI、SQLAlchemy、Alembic）、AI Agent（MCP、RAG、Function Calling、Milvus、Workflow、Agent 评测、Langfuse、LLM-as-a-Judge）、数据与消息（MySQL、PostgreSQL、Redis、RabbitMQ）。</desc>
+  <style>
+    @keyframes nodeCore {
+      0%, 100% { transform: scale(0.95); opacity: 0.92; }
+      50% { transform: scale(1.08); opacity: 1; }
+    }
+    @keyframes nodeWave {
+      0% { transform: scale(0.42); opacity: 0.26; }
+      70% { opacity: 0.07; }
+      100% { transform: scale(1.7); opacity: 0; }
+    }
+    @keyframes nodeOrbit {
+      0%     { transform: translate(13.5px, 0px); opacity: 0.95; }
+      25%    { transform: translate(0px, 4.8px); opacity: 1; }
+      50%    { transform: translate(-13.5px, 0px); opacity: 0.72; }
+      75%    { transform: translate(0px, -4.8px); opacity: 0.35; }
+      100%   { transform: translate(13.5px, 0px); opacity: 0.95; }
+    }
+    .node-core { transform-box: view-box; transform-origin: 791px 98px; animation: nodeCore 3.8s ease-in-out infinite; }
+    .node-wave-1 { transform-box: view-box; transform-origin: 791px 98px; animation: nodeWave 4.2s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .node-companion { animation: nodeOrbit 7.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .node-core, .node-wave-1, .node-companion { animation: none; }
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "PingFang SC", "Microsoft YaHei", monospace; }
+  </style>
+
+  <defs>
+    <radialGradient id="node-corona-l" gradientUnits="userSpaceOnUse" cx="791" cy="98" r="24">
+      <stop offset="0%" stop-color="#E86250" stop-opacity="0.26"/>
+      <stop offset="35%" stop-color="#C93B2B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#C93B2B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="node-orb-l" gradientUnits="userSpaceOnUse" cx="789.6" cy="96.6" r="5.2">
+      <stop offset="0%" stop-color="#FFDAD0"/>
+      <stop offset="30%" stop-color="#E85A47"/>
+      <stop offset="72%" stop-color="#C93B2B"/>
+      <stop offset="100%" stop-color="#8C2318"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="295" rx="12" fill="#FAFBFC" stroke="#D8DEE6"/>
+
+  <text class="sans" x="36" y="34" font-size="12" font-weight="500" letter-spacing="0.06em" fill="#57606A">开发经历</text>
+  <text class="sans" x="804" y="34" text-anchor="end" font-size="12" fill="#57606A">三段实习</text>
+  <line x1="36" y1="46" x2="804" y2="46" stroke="#DCE2E9" stroke-width="1"/>
+
+  <text class="sans" x="36" y="76" font-size="14.5" font-weight="500" fill="#28303B">后端开发</text>
+  <text class="sans" x="420" y="76" text-anchor="middle" font-size="14.5" font-weight="500" fill="#28303B">AI Agent 开发</text>
+  <text class="sans" x="804" y="76" text-anchor="end" font-size="14.5" font-weight="600" fill="#14181F">C 端产品工程</text>
+
+  <line x1="46.5" y1="98" x2="412" y2="98" stroke="#B8C1CE" stroke-width="1.1"/>
+  <line x1="428" y1="98" x2="774" y2="98" stroke="#B8C1CE" stroke-width="1.1"/>
+
+  <circle cx="40.5" cy="98" r="4.5" fill="#FAFBFC" stroke="#57606A" stroke-width="1.2"/>
+  <circle cx="420" cy="98" r="4.5" fill="#FAFBFC" stroke="#57606A" stroke-width="1.2"/>
+
+  <circle cx="791" cy="98" r="24" fill="url(#node-corona-l)"/>
+  <circle class="node-wave-1" cx="791" cy="98" r="12" stroke="#C93B2B" stroke-width="0.6" fill="none"/>
+  <g transform="translate(791 98) rotate(-22)">
+    <ellipse cx="0" cy="0" rx="13.5" ry="4.8" stroke="#C93B2B" stroke-width="0.75" opacity="0.45" fill="none"/>
+  </g>
+  <circle class="node-core" cx="791" cy="98" r="4.6" fill="url(#node-orb-l)"/>
+  <g transform="translate(791 98) rotate(-22)">
+    <circle class="node-companion" cx="0" cy="0" r="1.35" fill="#9E2419" stroke="#FFFFFF" stroke-width="0.55"/>
+  </g>
+
+  <text class="mono" x="804" y="122" text-anchor="end" font-size="11" fill="#57606A">2026.12 — <tspan class="sans">至今</tspan></text>
+
+  <!-- Section 2: 3-column Swiss Editorial Tech Index -->
+  <line x1="36" y1="142" x2="804" y2="142" stroke="#DCE2E9" stroke-width="1"/>
+
+  <line x1="292" y1="162" x2="292" y2="274" stroke="#E8ECF1" stroke-width="1"/>
+  <line x1="548" y1="162" x2="548" y2="274" stroke="#E8ECF1" stroke-width="1"/>
+
+  <!-- Column 01: Languages & Frameworks -->
+  <g>
+    <text class="mono" x="36" y="174" font-size="10.5" letter-spacing="0.08em" fill="#C93B2B">01</text>
+    <text class="sans" x="58" y="174" font-size="12" font-weight="500" letter-spacing="0.04em" fill="#57606A">语言与框架</text>
+    <line x1="36" y1="184" x2="266" y2="184" stroke="#E8ECF1" stroke-width="1"/>
+
+    <text class="sans" x="36" y="209" font-size="15" font-weight="600" fill="#14181F">Java</text>
+    <text class="mono" x="36" y="227" font-size="11.5" fill="#57606A">Spring Boot · MyBatis-Plus</text>
+
+    <text class="sans" x="36" y="254" font-size="15" font-weight="600" fill="#14181F">Python</text>
+    <text class="mono" x="36" y="272" font-size="11.5" fill="#57606A">FastAPI · SQLAlchemy · Alembic</text>
+  </g>
+
+  <!-- Column 02: AI Agent -->
+  <g>
+    <text class="mono" x="318" y="174" font-size="10.5" letter-spacing="0.08em" fill="#C93B2B">02</text>
+    <text class="sans" x="340" y="174" font-size="12" font-weight="500" letter-spacing="0.04em" fill="#57606A">AI Agent</text>
+    <line x1="318" y1="184" x2="522" y2="184" stroke="#E8ECF1" stroke-width="1"/>
+
+    <text class="sans" x="318" y="209" font-size="15" font-weight="600" fill="#14181F">MCP · RAG</text>
+    <text class="mono" x="318" y="227" font-size="11.5" fill="#57606A">Function Calling · Milvus</text>
+
+    <text class="sans" x="318" y="254" font-size="15" font-weight="600" fill="#14181F">Workflow · Agent 评测</text>
+    <text class="mono" x="318" y="272" font-size="11.5" fill="#57606A">Langfuse · LLM-as-a-Judge</text>
+  </g>
+
+  <!-- Column 03: Data & Messaging -->
+  <g>
+    <text class="mono" x="574" y="174" font-size="10.5" letter-spacing="0.08em" fill="#C93B2B">03</text>
+    <text class="sans" x="596" y="174" font-size="12" font-weight="500" letter-spacing="0.04em" fill="#57606A">数据与消息</text>
+    <line x1="574" y1="184" x2="804" y2="184" stroke="#E8ECF1" stroke-width="1"/>
+
+    <text class="sans" x="574" y="218" font-size="15" font-weight="600" fill="#14181F">MySQL</text>
+    <text class="sans" x="688" y="218" font-size="15" font-weight="600" fill="#14181F">PostgreSQL</text>
+
+    <text class="sans" x="574" y="263" font-size="15" font-weight="600" fill="#14181F">Redis</text>
+    <text class="sans" x="688" y="263" font-size="15" font-weight="600" fill="#14181F">RabbitMQ</text>
+  </g>
+</svg>

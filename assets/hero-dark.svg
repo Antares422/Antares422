@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="264" viewBox="0 0 840 264" fill="none" role="img" aria-labelledby="hero-title-d hero-desc-d">
+  <title id="hero-title-d">Antares — Java &amp; Python 开发者</title>
+  <desc id="hero-desc-d">Antares422 个人主页刊头：Java &amp; Python 开发者，名创优品（MINISO）C 端产品工程师实习生，右侧为天蝎座 α 心宿二精密星盘。</desc>
+  <style>
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes corePulse {
+      0%, 100% { transform: scale(0.95); opacity: 0.88; }
+      50% { transform: scale(1.07); opacity: 1; }
+    }
+    @keyframes coronaPulse {
+      0%, 100% { transform: scale(0.92); opacity: 0.72; }
+      50% { transform: scale(1.16); opacity: 1; }
+    }
+    @keyframes starWave {
+      0% { transform: scale(0.42); opacity: 0.32; }
+      70% { opacity: 0.09; }
+      100% { transform: scale(1.75); opacity: 0; }
+    }
+    @keyframes orbitDot {
+      0%     { transform: translate(23px, 0px); opacity: 0.95; }
+      12.5%  { transform: translate(16.3px, 5.7px); opacity: 1; }
+      25%    { transform: translate(0px, 8px); opacity: 1; }
+      37.5%  { transform: translate(-16.3px, 5.7px); opacity: 1; }
+      50%    { transform: translate(-23px, 0px); opacity: 0.78; }
+      62.5%  { transform: translate(-16.3px, -5.7px); opacity: 0.42; }
+      75%    { transform: translate(0px, -8px); opacity: 0.35; }
+      87.5%  { transform: translate(16.3px, -5.7px); opacity: 0.42; }
+      100%   { transform: translate(23px, 0px); opacity: 0.95; }
+    }
+    .dial-outer { transform-box: view-box; transform-origin: 656px 132px; animation: slowSpin 24s linear infinite; }
+    .antares-core { transform-box: view-box; transform-origin: 642px 112px; animation: corePulse 3.8s ease-in-out infinite; }
+    .antares-corona { transform-box: view-box; transform-origin: 642px 112px; animation: coronaPulse 3.8s ease-in-out infinite; }
+    .antares-wave-1 { transform-box: view-box; transform-origin: 642px 112px; animation: starWave 4.2s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .antares-companion { animation: orbitDot 7.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .dial-outer, .antares-core, .antares-corona, .antares-wave-1, .antares-companion { animation: none; }
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "PingFang SC", "Microsoft YaHei", monospace; }
+  </style>
+
+  <defs>
+    <clipPath id="hero-clip-d">
+      <rect x="0.5" y="0.5" width="839" height="263" rx="12"/>
+    </clipPath>
+    <radialGradient id="paper-glow-d" cx="0.77" cy="0.42" r="0.32">
+      <stop offset="0%" stop-color="#E05A47" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0D10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="antares-corona-d" gradientUnits="userSpaceOnUse" cx="642" cy="112" r="42">
+      <stop offset="0%" stop-color="#FF9B85" stop-opacity="0.48"/>
+      <stop offset="28%" stop-color="#E05A47" stop-opacity="0.22"/>
+      <stop offset="62%" stop-color="#B03A2E" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#E05A47" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="antares-orb-d" gradientUnits="userSpaceOnUse" cx="639.6" cy="109.6" r="8.2">
+      <stop offset="0%" stop-color="#FFF4EE"/>
+      <stop offset="28%" stop-color="#FF9680"/>
+      <stop offset="70%" stop-color="#E05A47"/>
+      <stop offset="100%" stop-color="#9A2D24"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="263" rx="12" fill="#0B0D10" stroke="#22262D"/>
+
+  <g clip-path="url(#hero-clip-d)">
+    <rect width="840" height="264" fill="url(#paper-glow-d)"/>
+
+    <!-- Subtle editorial column rule -->
+    <line x1="478" y1="0" x2="478" y2="264" stroke="#181C22" stroke-width="1"/>
+
+    <!-- Minimal masthead -->
+    <line x1="36" y1="42" x2="444" y2="42" stroke="#22262D" stroke-width="1"/>
+    <text class="mono" x="36" y="31" font-size="10.5" letter-spacing="0.14em" fill="#8B949E">ANTARES422</text>
+    <text class="mono" x="444" y="31" text-anchor="end" font-size="10.5" letter-spacing="0.12em" fill="#8B949E">α SCO</text>
+
+    <!-- Main display wordmark -->
+    <text class="sans" x="34" y="142" font-size="74" font-weight="700" letter-spacing="-0.045em" fill="#F2F4F7">Antares</text>
+
+    <!-- Direct factual subtitle -->
+    <text class="sans" x="36" y="182" font-size="15.5" font-weight="500" fill="#E6EDF3">Java &amp; Python 开发者</text>
+    <text class="sans" x="36" y="208" font-size="14" font-weight="400" fill="#8B949E">名创优品（MINISO）· C 端产品工程师实习生</text>
+
+    <!-- Right panel: Engraved Celestial Reticle & Scorpius -->
+    <g>
+      <circle cx="656" cy="132" r="164" stroke="#181C22" stroke-width="1"/>
+      <circle cx="656" cy="132" r="122" stroke="#1E232B" stroke-width="1"/>
+      <line x1="478" y1="132" x2="840" y2="132" stroke="#161A20" stroke-width="1"/>
+      <line x1="656" y1="0" x2="656" y2="264" stroke="#161A20" stroke-width="1"/>
+
+      <!-- Restrained visible rotation: outer degree ring -->
+      <g class="dial-outer" stroke="#465061">
+        <circle cx="656" cy="132" r="122" stroke-dasharray="1.5 17.7" stroke-width="5" opacity="0.88"/>
+        <circle cx="656" cy="132" r="138" stroke="#303846" stroke-dasharray="32 58 14 42" stroke-width="1.1"/>
+      </g>
+
+      <!-- Static inner hairline arcs -->
+      <circle cx="656" cy="132" r="80" stroke="#2A303A" stroke-width="0.9" stroke-dasharray="2 7"/>
+      <path d="M 656 46 A 86 86 0 0 1 728 86" stroke="#3E4654" stroke-width="1.1" fill="none"/>
+      <path d="M 656 218 A 86 86 0 0 1 584 178" stroke="#3E4654" stroke-width="1.1" fill="none"/>
+
+      <!-- Static field stars -->
+      <g fill="#7C8594" opacity="0.65">
+        <circle cx="516" cy="52" r="1"/>
+        <circle cx="542" cy="204" r="1"/>
+        <circle cx="586" cy="34" r="0.9"/>
+        <circle cx="732" cy="38" r="1.1"/>
+        <circle cx="798" cy="84" r="1.1"/>
+        <circle cx="786" cy="214" r="0.9"/>
+      </g>
+
+      <!-- Scorpius constellation -->
+      <g stroke="#3A4352" stroke-width="1.15" fill="none" stroke-linejoin="round">
+        <path d="M 556 72 L 584 50 M 548 112 L 584 82 M 566 158 L 602 122"/>
+        <path d="M 584 50 L 602 122 L 642 112 L 676 148 L 688 194 L 728 218 L 768 198 L 774 168"/>
+        <path d="M 584 82 L 642 112"/>
+      </g>
+
+      <g fill="#9AA4B2">
+        <circle cx="556" cy="72" r="1.8"/>
+        <circle cx="584" cy="50" r="2.2"/>
+        <circle cx="548" cy="112" r="1.6"/>
+        <circle cx="584" cy="82" r="2.0"/>
+        <circle cx="566" cy="158" r="1.7"/>
+        <circle cx="602" cy="122" r="2.5" fill="#C7CED8"/>
+        <circle cx="676" cy="148" r="2.1"/>
+        <circle cx="688" cy="194" r="2.2"/>
+        <circle cx="728" cy="218" r="2.3"/>
+        <circle cx="768" cy="198" r="2.0"/>
+        <circle cx="774" cy="168" r="1.8" fill="#C7CED8"/>
+      </g>
+
+      <!-- Alpha Scorpii (Antares A + B): layered red supergiant orb with tilted binary orbit -->
+      <circle class="antares-corona" cx="642" cy="112" r="42" fill="url(#antares-corona-d)"/>
+      <circle class="antares-wave-1" cx="642" cy="112" r="21" stroke="#E05A47" stroke-width="0.65" fill="none"/>
+      <g transform="translate(642 112) rotate(-22)">
+        <ellipse cx="0" cy="0" rx="23" ry="8" stroke="#E05A47" stroke-width="0.85" opacity="0.48" fill="none"/>
+      </g>
+      <circle class="antares-core" cx="642" cy="112" r="7.2" fill="url(#antares-orb-d)"/>
+      <g transform="translate(642 112) rotate(-22)">
+        <g class="antares-companion">
+          <circle cx="0" cy="0" r="3.6" fill="#FFE0D6" opacity="0.28"/>
+          <circle cx="0" cy="0" r="1.8" fill="#FFF6F2"/>
+        </g>
+      </g>
+
+      <!-- Minimal plate label (high-contrast >= 4.5:1) -->
+      <text class="mono" x="804" y="31" text-anchor="end" font-size="10" letter-spacing="0.08em" fill="#8B949E">16H 29M · -26° 25'</text>
+    </g>
+  </g>
+</svg>
